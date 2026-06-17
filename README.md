@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Saumya Sharma 👋
 
-<!--
-**Saumya0981/Saumya0981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A software developer building small, useful, free tools.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### EMI Ledger — Loan Repayment Calculator
+A calculator that shows monthly EMI, total interest, and the full
+month-by-month repayment schedule — built because most EMI calculators
+I'd used hide the amortization schedule behind ads or signups.
+
+- 🔗 [Live demo](https://emi-ledger.vercel.app/)
+- 💻 [Source code](https://github.com/Saumya0981/EMI-Ledger)
+
+📫 saumyasharma2112@gmail.com
